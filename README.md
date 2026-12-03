@@ -356,4 +356,4 @@ Exposure at default, loss given default, expected loss estimation, scenario anal
 
 ---
 
-Independent Data Engineering, Governance and Credit Risk Analytics Project | December 2026
+Independent Data Engineering, Governance and Credit Risk Analytics Project | 2026
