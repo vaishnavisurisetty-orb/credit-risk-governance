@@ -1,0 +1,23 @@
+run_id,run_timestamp,rule_id,rule_name,dimension,severity,target_layer,total_records,applicable_records,passed_records,failed_records,failure_pct,threshold_pct,status
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ001,Missing loan ID,Completeness,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ002,Duplicate loan ID,Uniqueness,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ003,Invalid source identifier,Validity,Critical,raw,2260701,2260701,2260668,33,0.0014597242182845056,0.0,FAIL
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ004,Invalid loan amount,Validity,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ005,Invalid funded amount,Validity,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ006,Excess funding,Consistency,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ007,Invalid effective income,Validity,Warning,curated,2260668,2260668,2260664,4,0.00017693885170224022,0.0,FAIL
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ008,Invalid effective DTI,Validity,Warning,curated,2260668,2260668,2260663,5,0.0002211735646278003,0.0,FAIL
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ009,Invalid loan term,Validity,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ010,Invalid interest rate,Validity,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ011,Invalid FICO range,Validity,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ012,Invalid credit grade,Validity,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ013,Missing joint income,Conditional Completeness,Critical,curated,2260668,120710,120710,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ014,Missing joint DTI,Conditional Completeness,Warning,curated,2260668,120710,120706,4,0.003313727114572115,0.0,FAIL
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ015,Missing secondary FICO,Temporal Completeness,Warning,curated,2260668,68985,68985,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ016,Missing current balance,Temporal Completeness,Warning,curated,2260668,2164766,2164766,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ017,Missing recent credit activity,Temporal Completeness,Warning,curated,2260668,1373228,1373166,62,0.004514909395963379,0.0,FAIL
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ018,Negative credit history,Consistency,Warning,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ019,Inconsistent credit accounts,Consistency,Warning,curated,2260668,2260668,2260666,2,8.846942585112011e-05,0.0,FAIL
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ020,Invalid loan status,Validity,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ021,Missing issue date,Completeness,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS
+41ef64b7-ae45-40ae-b93d-71a5bf889d0e,2026-12-03 12:27:17.739977+00:00,DQ022,Invalid installment,Validity,Critical,curated,2260668,2260668,2260668,0,0.0,0.0,PASS

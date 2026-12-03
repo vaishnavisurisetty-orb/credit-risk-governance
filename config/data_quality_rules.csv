@@ -1,0 +1,23 @@
+rule_id,rule_name,dimension,severity,target_layer,applicability_condition,failure_condition,threshold_pct
+DQ001,Missing loan ID,Completeness,Critical,curated,TRUE,"loan_id IS NULL OR TRIM(loan_id) = ''",0
+DQ002,Duplicate loan ID,Uniqueness,Critical,curated,TRUE,id_occurrences > 1,0
+DQ003,Invalid source identifier,Validity,Critical,raw,TRUE,SAFE_CAST(id AS INT64) IS NULL,0
+DQ004,Invalid loan amount,Validity,Critical,curated,TRUE,loan_amount IS NULL OR loan_amount <= 0,0
+DQ005,Invalid funded amount,Validity,Critical,curated,TRUE,funded_amount IS NULL OR funded_amount <= 0,0
+DQ006,Excess funding,Consistency,Critical,curated,TRUE,funded_amount > loan_amount,0
+DQ007,Invalid effective income,Validity,Warning,curated,TRUE,effective_income IS NULL OR effective_income <= 0,0
+DQ008,Invalid effective DTI,Validity,Warning,curated,TRUE,effective_dti IS NULL OR effective_dti < 0,0
+DQ009,Invalid loan term,Validity,Critical,curated,TRUE,"term_months IS NULL OR term_months NOT IN (36,60)",0
+DQ010,Invalid interest rate,Validity,Critical,curated,TRUE,interest_rate IS NULL OR interest_rate NOT BETWEEN 0 AND 100,0
+DQ011,Invalid FICO range,Validity,Critical,curated,TRUE,"fico_low IS NULL OR fico_high IS NULL OR fico_low < 300 OR fico_high > 850 OR fico_high < fico_low",0
+DQ012,Invalid credit grade,Validity,Critical,curated,TRUE,"grade IS NULL OR grade NOT IN ('A','B','C','D','E','F','G')",0
+DQ013,Missing joint income,Conditional Completeness,Critical,curated,application_type = 'Joint App',joint_annual_income IS NULL,0
+DQ014,Missing joint DTI,Conditional Completeness,Warning,curated,application_type = 'Joint App',joint_dti IS NULL,0
+DQ015,Missing secondary FICO,Temporal Completeness,Warning,curated,application_type = 'Joint App' AND issue_year >= 2018,secondary_fico_score IS NULL,0
+DQ016,Missing current balance,Temporal Completeness,Warning,curated,issue_year >= 2013,total_current_balance IS NULL,0
+DQ017,Missing recent credit activity,Temporal Completeness,Warning,curated,issue_year >= 2016,accounts_opened_6m IS NULL OR credit_union_trades IS NULL,0
+DQ018,Negative credit history,Consistency,Warning,curated,TRUE,credit_history_months < 0,0
+DQ019,Inconsistent credit accounts,Consistency,Warning,curated,TRUE,open_accounts > total_accounts,0
+DQ020,Invalid loan status,Validity,Critical,curated,TRUE,"loan_status IS NULL OR loan_status NOT IN ('Fully Paid','Current','Charged Off','Late (31-120 days)','In Grace Period','Late (16-30 days)','Does not meet the credit policy. Status:Fully Paid','Does not meet the credit policy. Status:Charged Off','Default')",0
+DQ021,Missing issue date,Completeness,Critical,curated,TRUE,issue_date IS NULL,0
+DQ022,Invalid installment,Validity,Critical,curated,TRUE,installment IS NULL OR installment <= 0,0

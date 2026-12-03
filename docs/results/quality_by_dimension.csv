@@ -1,0 +1,8 @@
+target_layer,dimension,total_rules,passed_rules,failed_rules,validation_evaluations,total_violations,failure_rate_pct
+curated,Completeness,2,2,0,4521336,0,0.0
+curated,Conditional Completeness,2,1,1,241420,4,0.001657
+curated,Consistency,3,2,1,6782004,2,2.9e-05
+curated,Temporal Completeness,3,2,1,3606979,62,0.001719
+curated,Uniqueness,1,1,0,2260668,0,0.0
+curated,Validity,10,8,2,22606680,9,4e-05
+raw,Validity,1,0,1,2260701,33,0.00146

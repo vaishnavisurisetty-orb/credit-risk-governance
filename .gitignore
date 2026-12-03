@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+
+# Source datasets
+data/
+*.parquet
+*.csv.gz
+
+# Generated outputs
+outputs/
+
+# Credentials and secrets
+.env
+.env.*
+credentials.json
+service-account*.json
+*service_account*.json
+application_default_credentials.json
+
+# System files
+.DS_Store
+Thumbs.db
