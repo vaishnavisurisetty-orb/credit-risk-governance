@@ -1,0 +1,4 @@
+dataset_split,total_records,unique_loan_ids,fully_paid,charged_off,invalid_labels,charge_off_rate_pct,earliest_issue_date,latest_issue_date
+TRAIN,157993,157993,138213,19780,0,12.5195,2011-01-01,2013-12-01
+VALIDATION,162570,162570,140255,22315,0,13.7264,2014-01-01,2014-12-01
+TEST,282787,282787,240698,42089,0,14.8836,2015-01-01,2015-12-01

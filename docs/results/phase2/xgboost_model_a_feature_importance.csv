@@ -1,0 +1,45 @@
+feature,importance
+numerical__fico_score,0.111444965
+numerical__annual_income,0.056747593
+numerical__inquiries_6m,0.056162998
+categorical__purpose_small_business,0.052065793
+categorical__home_ownership_MORTGAGE,0.051004678
+categorical__purpose_credit_card,0.050423168
+categorical__purpose_other,0.036255516
+categorical__emp_length_MISSING,0.03542449
+categorical__home_ownership_RENT,0.034968227
+numerical__loan_to_income_ratio,0.032841768
+numerical__individual_dti,0.023843106
+categorical__emp_length_10+ years,0.022445083
+numerical__revolving_utilization,0.022326076
+numerical__open_account_ratio,0.021582792
+categorical__purpose_debt_consolidation,0.020611286
+categorical__purpose_medical,0.019019993
+numerical__revolving_balance,0.018573927
+numerical__loan_amount,0.017900132
+categorical__emp_length_< 1 year,0.017637333
+numerical__public_records,0.016096512
+categorical__purpose_major_purchase,0.015800666
+numerical__open_accounts,0.015203703
+numerical__credit_history_months,0.015154516
+categorical__emp_length_2 years,0.0148551315
+categorical__emp_length_1 year,0.0144540155
+categorical__purpose_house,0.014435042
+categorical__purpose_moving,0.01433963
+categorical__emp_length_5 years,0.013941853
+categorical__purpose_home_improvement,0.013604453
+numerical__total_accounts,0.013284038
+categorical__emp_length_9 years,0.013197153
+categorical__emp_length_7 years,0.0129264
+numerical__delinquencies_2yrs,0.012343851
+categorical__purpose_vacation,0.01229363
+categorical__emp_length_6 years,0.012073824
+categorical__purpose_car,0.011572225
+categorical__emp_length_8 years,0.011388284
+categorical__purpose_wedding,0.0111400215
+categorical__emp_length_3 years,0.010983061
+categorical__home_ownership_OWN,0.010654967
+categorical__emp_length_4 years,0.01057819
+categorical__purpose_renewable_energy,0.008399976
+categorical__home_ownership_OTHER,0.0
+categorical__home_ownership_NONE,0.0

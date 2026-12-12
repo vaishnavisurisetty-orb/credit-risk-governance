@@ -1,0 +1,7 @@
+comparison,reference_population,comparison_population,feature,feature_type,reference_records,comparison_records,bins,psi,status
+train_vs_test,train,test,model_b_predicted_risk,MODEL_SCORE,157993,282787,10,0.04794975928531864,STABLE
+train_vs_test,train,test,model_a_predicted_risk,MODEL_SCORE,157993,282787,10,0.002866571806305071,STABLE
+train_vs_validation,train,validation,model_a_predicted_risk,MODEL_SCORE,157993,162570,10,0.007114232104215878,STABLE
+train_vs_validation,train,validation,model_b_predicted_risk,MODEL_SCORE,157993,162570,10,0.004212068988715791,STABLE
+validation_vs_test,validation,test,model_b_predicted_risk,MODEL_SCORE,162570,282787,10,0.026416547398750916,STABLE
+validation_vs_test,validation,test,model_a_predicted_risk,MODEL_SCORE,162570,282787,10,0.0012597012901547243,STABLE

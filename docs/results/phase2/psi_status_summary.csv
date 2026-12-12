@@ -1,0 +1,8 @@
+comparison,status,features
+train_vs_test,MODERATE_SHIFT,1
+train_vs_test,SIGNIFICANT_SHIFT,1
+train_vs_test,STABLE,21
+train_vs_validation,MODERATE_SHIFT,1
+train_vs_validation,STABLE,22
+validation_vs_test,MODERATE_SHIFT,1
+validation_vs_test,STABLE,22

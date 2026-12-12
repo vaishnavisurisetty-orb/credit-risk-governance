@@ -1,0 +1,68 @@
+{
+    "target": "charge_off_label",
+    "population": {
+        "term_months": 36,
+        "application_type": "Individual",
+        "train_years": [
+            2011,
+            2012,
+            2013
+        ],
+        "validation_years": [
+            2014
+        ],
+        "test_years": [
+            2015
+        ]
+    },
+    "model_a": {
+        "numerical": [
+            "loan_amount",
+            "annual_income",
+            "individual_dti",
+            "fico_score",
+            "credit_history_months",
+            "open_accounts",
+            "total_accounts",
+            "delinquencies_2yrs",
+            "inquiries_6m",
+            "public_records",
+            "revolving_balance",
+            "revolving_utilization",
+            "loan_to_income_ratio",
+            "open_account_ratio"
+        ],
+        "categorical": [
+            "purpose",
+            "home_ownership",
+            "emp_length"
+        ]
+    },
+    "model_b": {
+        "numerical": [
+            "loan_amount",
+            "annual_income",
+            "individual_dti",
+            "fico_score",
+            "credit_history_months",
+            "open_accounts",
+            "total_accounts",
+            "delinquencies_2yrs",
+            "inquiries_6m",
+            "public_records",
+            "revolving_balance",
+            "revolving_utilization",
+            "loan_to_income_ratio",
+            "open_account_ratio",
+            "interest_rate",
+            "installment"
+        ],
+        "categorical": [
+            "purpose",
+            "home_ownership",
+            "emp_length",
+            "sub_grade",
+            "verification_status"
+        ]
+    }
+}

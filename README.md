@@ -357,3 +357,36 @@ Exposure at default, loss given default, expected loss estimation, scenario anal
 ---
 
 Independent Data Engineering, Governance and Credit Risk Analytics Project | 2026
+
+## Phase 2 â€” Predictive modelling, explainability and validation
+
+Developed and evaluated six base-model experiments and two calibrated configurations on 603,350 historical accepted loans, with a held-out 2015 cohort of 282,787 loans. Compared borrower/loan features against underwriting-augmented features using logistic regression, XGBoost and Optuna. Applied Platt scaling, exact TreeSHAP and population stability monitoring.
+
+### Results
+| Configuration | AUC | KS | Brier | Log loss | ECE |
+|---|---:|---:|---:|---:|---:|
+| logistic_model_a | 0.653649 | 0.221810 | 0.122547 | 0.404067 | 0.021787 |
+| logistic_model_b | 0.677803 | 0.260418 | 0.121612 | 0.400194 | 0.031143 |
+| xgboost_model_a | 0.664238 | 0.237625 | 0.121778 | 0.400658 | 0.020083 |
+| xgboost_model_b | 0.684101 | 0.264283 | 0.121497 | 0.400017 | 0.036929 |
+| optimized_xgboost_model_a | 0.664302 | 0.237964 | 0.121739 | 0.400528 | 0.019959 |
+| optimized_xgboost_model_a_calibrated | 0.664302 | 0.237964 | 0.121643 | 0.400080 | 0.017666 |
+| optimized_xgboost_model_b | 0.684547 | 0.265456 | 0.121344 | 0.399395 | 0.036057 |
+| optimized_xgboost_model_b_calibrated | 0.684547 | 0.265456 | 0.120753 | 0.396929 | 0.028577 |
+
+- Best test AUC: 0.684547; KS: 26.55%; Gini: 36.91%.
+- Calibrated Model B reduces ECE by 20.74% relative to its uncalibrated version, but underestimates observed risk by 2.86 percentage points.
+- Highest-to-lowest risk decile observed charge-off ratio: 10.08x; top 30% captures 50.87% of charge-offs.
+- 10,000 borrower-model TreeSHAP explanations; both additivity checks passed.
+- 69 PSI assessments: 65 stable, 3 moderate, 1 significant (interest rate).
+
+![Model A SHAP](docs/results/phase2/optimized_xgboost_model_a_beeswarm.webp)
+
+![Model B SHAP](docs/results/phase2/optimized_xgboost_model_b_beeswarm.webp)
+
+### Reproduction order
+Run local scripts 12â€“20 in numeric order after Phase 1, with the modelling configuration and dependencies used during development. Scripts 12â€“13 profile/build data; 14â€“16 train and optimize; 17 calibrates; 18 explains; 19 evaluates the held-out cohort; 20 monitors stability. See [model card](MODEL_CARD.md) and [aggregate evidence](docs/results/phase2/).
+
+### Limitations
+Retrospective accepted-loan research, not fixed-horizon PD or production underwriting. Calibration drift remains unresolved; no causal or fairness claims. Phase 3 credit economics is planned, not completed.
+

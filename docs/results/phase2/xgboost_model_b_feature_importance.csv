@@ -1,0 +1,85 @@
+feature,importance
+numerical__interest_rate,0.12578182
+categorical__sub_grade_A1,0.06817614
+numerical__annual_income,0.04161502
+categorical__purpose_small_business,0.025914
+numerical__fico_score,0.023541046
+categorical__purpose_credit_card,0.023270875
+numerical__loan_to_income_ratio,0.023083735
+numerical__inquiries_6m,0.021385096
+categorical__home_ownership_MORTGAGE,0.02118404
+categorical__emp_length_MISSING,0.02066158
+categorical__home_ownership_RENT,0.016641552
+numerical__individual_dti,0.015976062
+categorical__purpose_moving,0.015104027
+categorical__sub_grade_A2,0.014873976
+categorical__sub_grade_D3,0.014122241
+numerical__loan_amount,0.013763043
+categorical__emp_length_10+ years,0.013745431
+numerical__revolving_balance,0.013089208
+categorical__purpose_other,0.013081512
+numerical__open_account_ratio,0.012810435
+numerical__installment,0.012335555
+categorical__emp_length_9 years,0.012214305
+categorical__emp_length_7 years,0.011898958
+categorical__sub_grade_B5,0.011673047
+categorical__emp_length_3 years,0.011394148
+categorical__purpose_vacation,0.011281065
+numerical__revolving_utilization,0.011239504
+categorical__emp_length_< 1 year,0.011088603
+categorical__sub_grade_B1,0.011042137
+categorical__verification_status_Source Verified,0.010968773
+categorical__emp_length_1 year,0.010931935
+numerical__public_records,0.01082707
+categorical__home_ownership_OWN,0.010527689
+numerical__credit_history_months,0.010426281
+categorical__emp_length_2 years,0.010174729
+categorical__purpose_major_purchase,0.010070388
+numerical__open_accounts,0.009933698
+categorical__sub_grade_E2,0.009734527
+categorical__sub_grade_E5,0.0096646175
+categorical__sub_grade_C5,0.009553283
+numerical__delinquencies_2yrs,0.009459189
+categorical__verification_status_Verified,0.00940508
+numerical__total_accounts,0.0093487175
+categorical__emp_length_8 years,0.009282892
+categorical__purpose_debt_consolidation,0.009279527
+categorical__verification_status_Not Verified,0.009133754
+categorical__purpose_home_improvement,0.009125181
+categorical__sub_grade_D4,0.009041636
+categorical__sub_grade_E1,0.008976228
+categorical__sub_grade_B4,0.008938761
+categorical__sub_grade_A5,0.00881193
+categorical__emp_length_5 years,0.008800244
+categorical__sub_grade_B2,0.008784826
+categorical__purpose_medical,0.0087417755
+categorical__sub_grade_C4,0.008701752
+categorical__sub_grade_C1,0.008651254
+categorical__emp_length_6 years,0.008636488
+categorical__purpose_car,0.008581349
+categorical__sub_grade_D5,0.008461938
+categorical__purpose_wedding,0.008456343
+categorical__sub_grade_B3,0.0083505185
+categorical__sub_grade_A3,0.008177105
+categorical__sub_grade_C3,0.008052586
+categorical__sub_grade_C2,0.008026628
+categorical__emp_length_4 years,0.0075941565
+categorical__purpose_house,0.0074997125
+categorical__sub_grade_D2,0.0072501437
+categorical__sub_grade_F4,0.0059981532
+categorical__purpose_renewable_energy,0.005631045
+categorical__sub_grade_A4,0.0
+categorical__home_ownership_OTHER,0.0
+categorical__home_ownership_NONE,0.0
+categorical__sub_grade_D1,0.0
+categorical__sub_grade_F1,0.0
+categorical__sub_grade_E4,0.0
+categorical__sub_grade_E3,0.0
+categorical__sub_grade_F5,0.0
+categorical__sub_grade_F3,0.0
+categorical__sub_grade_F2,0.0
+categorical__sub_grade_G1,0.0
+categorical__sub_grade_G4,0.0
+categorical__sub_grade_G3,0.0
+categorical__sub_grade_G2,0.0
+categorical__sub_grade_G5,0.0
