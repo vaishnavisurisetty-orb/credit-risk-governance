@@ -346,13 +346,13 @@ Original borrower-level records, record-level exception exports and authenticati
 
 Cloud ingestion, profiling, transformations, automated quality controls, reconciliation, metadata management and governance reporting.
 
-**Phase 2 — Credit Risk Modelling (Planned)**
+**Phase 2 — Credit Risk Modelling (Completed)**
 
 Temporal validation, feature selection, probability-of-default modelling, hyperparameter optimization and SHAP-based explainability.
 
-**Phase 3 — Risk Analytics and Orchestration (Planned)**
+**Phase 3 — Credit Decision Economics (Completed)**
 
-Exposure at default, loss given default, expected loss estimation, scenario analysis, automated orchestration and business intelligence dashboards.
+Expected credit loss, amortized loan profitability, constrained credit policy optimization and portfolio stress testing. Production orchestration and business intelligence dashboards remain future work.
 
 ---
 
@@ -388,5 +388,144 @@ Developed and evaluated six base-model experiments and two calibrated configurat
 Run local scripts 12â€“20 in numeric order after Phase 1, with the modelling configuration and dependencies used during development. Scripts 12â€“13 profile/build data; 14â€“16 train and optimize; 17 calibrates; 18 explains; 19 evaluates the held-out cohort; 20 monitors stability. See [model card](MODEL_CARD.md) and [aggregate evidence](docs/results/phase2/).
 
 ### Limitations
-Retrospective accepted-loan research, not fixed-horizon PD or production underwriting. Calibration drift remains unresolved; no causal or fairness claims. Phase 3 credit economics is planned, not completed.
+Retrospective accepted-loan research, not fixed-horizon PD or production underwriting. Calibration drift remains unresolved; no causal or fairness claims. Phase 3 credit economics has been completed as a retrospective research prototype. See [Strategy Card](STRATEGY_CARD.md) for results and limitations.
 
+---
+
+## Phase 3 — Credit Decision Economics and Portfolio Strategy
+
+**Status: Completed — Research prototype**
+
+Phase 3 extends the governed data assets and calibrated
+credit risk models into a financial decision framework.
+
+### End-to-End Analytical Architecture
+
+```mermaid
+flowchart TD
+    A[Governed Lending Data] --> B[Calibrated Credit Risk Model]
+    B --> C[Expected Credit Loss]
+    C --> D[Amortized Loan Profitability]
+    D --> E[Constrained Credit Policy Optimization]
+    E --> F[Frozen Portfolio Decisions]
+    F --> G[Portfolio Stress Testing]
+    G --> H[Strategy Evaluation and Governance]
+```
+
+### Scope and Key Results
+
+| Metric | Result |
+|---|---:|
+| Loans evaluated | 373,402 |
+| Total originated exposure | $4.75 billion |
+| Test portfolio exposure | $3.62 billion |
+| Candidate credit policies evaluated | 1,645 |
+| Feasible validation policies | 14 |
+| Combined stress scenarios | 4 |
+| Single-factor sensitivity dimensions | 6 |
+| Joint PD-funding combinations | 56 |
+| Reverse stress dimensions | 3 |
+
+### Expected Credit Loss
+
+Estimated credit losses using calibrated eventual charge-off
+probabilities and illustrative LGD and EAD assumptions.
+
+Base test ECL before amortization adjustment: $171.99 million.
+
+### Risk-Adjusted Profitability
+
+Developed loan-level amortization and lifetime contribution
+models incorporating interest income, funding expenses,
+servicing costs, origination costs and credit losses.
+
+![Portfolio profit bridge](docs/results/phase3/profitability/portfolio_profit_bridge.png)
+
+### Credit Decision Optimization
+
+Evaluated 1,645 candidate policies on validation data using
+risk, profitability and portfolio retention constraints.
+
+Selected policy: maximum PD of 23%, non-negative expected
+profit margin and zero PD buffer.
+
+| Test metric | Baseline | Selected policy |
+|---|---:|---:|
+| Retained loans | 282,787 | 160,489 |
+| Expected profit | $95.19M | $100.83M |
+| Expected credit loss | $171.98M | $108.53M |
+| Expected profit margin | 2.63% | 4.16% |
+| Loan retention | 100% | 56.75% |
+| Exposure retention | 100% | 66.98% |
+
+The selected strategy increased simulated expected profit
+by 5.92% and reduced aggregate expected credit loss by 36.89%.
+
+The test loan retention guardrail failed. Observed charge-offs
+also exceeded predicted risk in the selected population.
+The strategy is not approved for deployment.
+
+![Credit strategy comparison](docs/results/phase3/credit_decision/test_strategy_profit_comparison.png)
+
+### Portfolio Stress Testing
+
+| Scenario | Baseline profit | Selected portfolio profit |
+|---|---:|---:|
+| Base | $95.19M | $100.83M |
+| Mild | -$16.48M | $28.43M |
+| Moderate | -$171.28M | -$71.00M |
+| Severe | -$462.03M | -$258.33M |
+
+![Stress profit comparison](docs/results/phase3/stress_testing/stress_profit_comparison.png)
+
+Single-factor, joint PD-funding sensitivity and reverse
+stress tests assess portfolio vulnerability under
+illustrative economic assumptions.
+
+![PD and funding sensitivity](docs/results/phase3/stress_testing/optimized_sensitivity_heatmap.png)
+
+### Phase 3 Execution
+
+Run after completing Phase 2 and generating the required
+local calibrated scores and modelling datasets.
+
+```powershell
+python scripts/21_expected_credit_loss.py
+python scripts/22_risk_adjusted_profitability.py
+python scripts/23_credit_decision_strategy.py
+python scripts/24_portfolio_stress_testing.py
+```
+
+### Evidence and Governance
+
+- [Expected credit loss results](docs/results/phase3/expected_credit_loss/)
+- [Profitability results](docs/results/phase3/profitability/)
+- [Credit policy results](docs/results/phase3/credit_decision/)
+- [Stress testing results](docs/results/phase3/stress_testing/)
+- [Model card](MODEL_CARD.md)
+- [Strategy card](STRATEGY_CARD.md)
+
+### Interpretation and Limitations
+
+All financial outcomes are retrospective simulations.
+PD represents eventual charge-off probability rather than
+a regulatory fixed-horizon PD. LGD, EAD and economic costs
+are illustrative assumptions.
+
+Profit represents undiscounted lifetime contribution,
+not realized accounting profit. Aggregate ECL reductions
+partly reflect reduced portfolio exposure.
+
+The selected policy requires independent validation,
+calibration improvement and portfolio volume reassessment.
+
+No production deployment, actual lending decisions or
+regulatory compliance claims are made.
+
+### Future Development
+
+- Independent probability calibration and policy validation.
+- Empirical LGD, EAD and recovery timing estimation.
+- Stress-aware policy optimization and concentration limits.
+- Scheduled pipeline orchestration and historical monitoring.
+- Business intelligence dashboards.

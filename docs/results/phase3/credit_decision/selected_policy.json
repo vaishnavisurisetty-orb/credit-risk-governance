@@ -1,0 +1,15 @@
+{
+    "policy_id": 128,
+    "max_pd": 0.23,
+    "min_margin": 0.0,
+    "pd_buffer": 0.0,
+    "selection_population": "VALIDATION",
+    "objective": "maximize buffered expected lifetime profit",
+    "guardrails": {
+        "min_loan_retention": 0.6,
+        "min_exposure_retention": 0.6,
+        "max_mean_pd": 0.12,
+        "max_ecl_rate": 0.05,
+        "min_profit_margin": 0.03
+    }
+}

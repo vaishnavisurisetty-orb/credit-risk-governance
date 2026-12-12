@@ -1,0 +1,15 @@
+{
+    "annual_funding_cost": 0.05,
+    "origination_cost_usd": 100.0,
+    "monthly_servicing_cost_usd": 5.0,
+    "lgd": 0.6,
+    "target_ead_factor": 0.7,
+    "term_months": 36,
+    "installment_tolerance_usd": 1.0,
+    "pd_definition": "eventual charge-off probability proxy",
+    "default_timing": "scheduled closing balance nearest target EAD",
+    "profit_definition": "undiscounted lifetime contribution proxy",
+    "prepayment_modelled": false,
+    "capital_cost_modelled": false,
+    "taxes_modelled": false
+}
